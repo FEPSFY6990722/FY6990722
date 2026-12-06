@@ -137,12 +137,19 @@ Space weather, despite its name, is not traditional atmospheric weather; rather,
 </div>
 
 <h4>2) Coronal Mass Ejections and Geomagnetic Storms</h4>
-       
-       <p>
-       kdskglsdfs
+     <li>Coronal Mass Ejections</li>  
+       <p id="Analysis_InText4">
+       Starting with Coronal Mass Ejections (CMEs). These phenomena are huge clouds of magnetised gas and plasma blasted out from the Sun's outer layer. Each event can expel billions of tons of coronal plasma into space along with a built-in magnetic field much stronger than the normal IMF carried by the solar wind. CMEs move outward through space far from the Sun, and their speeds vary widely. Because this speed range is so large, the fastest eruptions directed toward Earth can arrive in about 16–18 hours, whereas the slowest ones take several days. According to NOAA (n.d.), the slowest CMEs move at under 250 km/s, while the fastest reach speeds up to 3,000 km/s, expanding in size the farther they propagate from the Sun. 
        </p>
- 
+       <p id="Analysis_InText5">
+       Now, what happens when one of those CMEs actually reaches Earth? When an Earth-directed CME collides with Earth's magnetosphere, it can trigger a geomagnetic storm. How strong that storm gets depends mainly on the strength and direction of the CME's magnetic field—especially if that magnetic field points southward for a long period, which lets it connect strongly with Earth's own magnetic field. Another cool thing is that satellites like DSCOVR sit between the Sun and Earth and can detect an incoming CME about 15 to 60 minutes before it hits us, giving forecasters time to rate the geomagnetic storm on NOAA's five-level scale.
+       photo:
+       </p>
 
+    <li> Geomagnetic Storms </li>
+    <p id="Analysis_InText6">
+     Coming to geomagnetic storms now, they are disturbances in Earth's magnetosphere due to efficient energy exchange from the solar wind to the space environment surrounding Earth. These exchanges cause major changes to the currents, plasma, and fields in Earth's magnetosphere. For a geomagnetic storm to happen, the solar wind needs to blow at high speeds for several hours, and its magnetic field has to point southward—which is the opposite direction of Earth's magnetic field. Because they point in opposite directions on the sun-facing side of the magnetosphere, energy transfers from the solar wind into Earth's magnetic field. As all this energy enters Earth's magnetosphere, charged particles follow Earth's magnetic field lines down into the upper atmosphere near the poles, creating the colourful light displays known as the aurora (the Northern and Southern Lights). While geomagnetic storms produce impressive auroras in the night sky, those same bursts of energy and electrical currents in the upper atmosphere can seriously disrupt modern technology on Earth and in orbit.
+    </p>
 <h4>3) Effects of Space Weather on Earth and Technology</h4>
 <p>
 asdasdasd
@@ -241,8 +248,11 @@ asdasdasd
     const Analysis1Count = displayWordCount("Analysis_InText1");
     const Analysis2Count = displayWordCount("Analysis_InText2");
     const Analysis3Count = displayWordCount("Analysis_InText3");
+    const Analysis4Count = displayWordCount("Analysis_InText4");
+    const Analysis5Count = displayWordCount("Analysis_InText5");
+    const Analysis6Count = displayWordCount("Analysis_InText6");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + Analysis1Count + Analysis2Count + Analysis3Count;
+    const totalWordCount = IntroductionCount + Analysis1Count + Analysis2Count + Analysis3Count + Analysis4Count + Analysis5Count + Analysis6Count;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
